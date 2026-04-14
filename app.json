@@ -1,28 +1,32 @@
 {
   "expo": {
-    "name": "givself-mobile",
-    "slug": "givself-mobile",
+    "name": "GivSelf",
+    "slug": "givself",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "givselfmobile",
+    "scheme": "givself",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0F172A"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.givself.app",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "GivSelf connects to your inverter and server on the local network"
+      }
     },
     "android": {
+      "package": "com.givself.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0F172A"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "edgeToEdgeEnabled": true
     },
     "web": {
       "bundler": "metro",
@@ -34,6 +38,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d7d8bd6e-5cce-44c2-9de8-fdd38e74d2f7"
+      },
+      "router": {}
+    },
+    "owner": "thejoshgriffith"
   }
 }
